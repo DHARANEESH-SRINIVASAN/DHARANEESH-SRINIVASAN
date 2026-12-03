@@ -66,7 +66,7 @@ What went into it: a Spring MVC `HttpMessageConverter` that only answers when as
   <a href="https://github.com/DHARANEESH-SRINIVASAN/leapwire"><b>Leapwire</b></a> removes request waterfalls without code changes. Most screens load their data as a chain, where each request needs a value from the previous answer. A Spring Boot starter learns those chains from ordinary traffic, whatever their length, shape or endpoint names, then answers the first request with every follow-up answer in one streamed response, fetched through the real Spring Security filter chain with the user's own credentials. A small npm package wraps <code>fetch</code> and serves the follow-ups from memory, in the browser and in React Native.
 </p>
 
-<p><a href="https://github.com/DHARANEESH-SRINIVASAN/leapwire">Source, protocol and benchmark</a></p>
+<p><a href="https://dharaneesh-srinivasan.github.io/leapwire/"><b>▶ Live demo</b></a> · <a href="https://github.com/DHARANEESH-SRINIVASAN/leapwire">Source, protocol and benchmark</a></p>
 
 | Measured example: an order screen whose 6 calls depend on each other, in Chrome | Without | With Leapwire |
 |---|---:|---:|
