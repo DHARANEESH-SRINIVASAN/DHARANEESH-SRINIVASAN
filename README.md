@@ -5,6 +5,10 @@
   I build the backends and data-heavy frontends behind enterprise analytics apps, and I care about how fast the data gets from one to the other.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/dharaneesh-s-989bb2259"><img src="https://img.shields.io/badge/LinkedIn-Dharaneesh%20S-0a66c2?style=for-the-badge" alt="LinkedIn: Dharaneesh S"/></a>
+</p>
+
 <br/>
 
 ## Open-source projects
