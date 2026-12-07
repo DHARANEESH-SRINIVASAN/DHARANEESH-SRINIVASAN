@@ -41,10 +41,10 @@
 
 <div data-stats="columnwire" align="center">
 
-<a href="https://npm-stat.com/charts.html?package=columnwire"><img src="https://img.shields.io/badge/npm%20downloads-819-2f9e44?style=for-the-badge" alt="npm downloads: 819"/></a>
-<img src="https://img.shields.io/badge/last%2030%20days-164-3b5bdb?style=for-the-badge" alt="last 30 days: 164"/> <img src="https://img.shields.io/badge/last%207%20days-34-7048e8?style=for-the-badge" alt="last 7 days: 34"/>
+<a href="https://npm-stat.com/charts.html?package=columnwire"><img src="https://img.shields.io/badge/npm%20downloads-825-2f9e44?style=for-the-badge" alt="npm downloads: 825"/></a>
+<img src="https://img.shields.io/badge/last%2030%20days-157-3b5bdb?style=for-the-badge" alt="last 30 days: 157"/> <img src="https://img.shields.io/badge/last%207%20days-40-7048e8?style=for-the-badge" alt="last 7 days: 40"/>
 
-<sub>Downloads of <code>columnwire</code> from npm since Nov 2, 2026, data through Dec 5, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
+<sub>Downloads of <code>columnwire</code> from npm since Nov 2, 2026, data through Dec 6, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
 
 </div>
 
@@ -87,9 +87,9 @@ What went into it: a Spring MVC `HttpMessageConverter` that only answers when as
 <div data-stats="leapwire" align="center">
 
 <a href="https://npm-stat.com/charts.html?package=leapwire"><img src="https://img.shields.io/badge/npm%20downloads-460-2f9e44?style=for-the-badge" alt="npm downloads: 460"/></a>
-<img src="https://img.shields.io/badge/last%2030%20days-119-3b5bdb?style=for-the-badge" alt="last 30 days: 119"/> <img src="https://img.shields.io/badge/last%207%20days-17-7048e8?style=for-the-badge" alt="last 7 days: 17"/>
+<img src="https://img.shields.io/badge/last%2030%20days-102-3b5bdb?style=for-the-badge" alt="last 30 days: 102"/> <img src="https://img.shields.io/badge/last%207%20days-17-7048e8?style=for-the-badge" alt="last 7 days: 17"/>
 
-<sub>Downloads of <code>leapwire</code> from npm since Nov 3, 2026, data through Dec 5, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
+<sub>Downloads of <code>leapwire</code> from npm since Nov 3, 2026, data through Dec 6, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
 
 </div>
 
