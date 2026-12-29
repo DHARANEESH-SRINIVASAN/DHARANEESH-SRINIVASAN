@@ -42,9 +42,9 @@
 <div data-stats="columnwire" align="center">
 
 <a href="https://npm-stat.com/charts.html?package=columnwire"><img src="https://img.shields.io/badge/npm%20downloads-938-2f9e44?style=for-the-badge" alt="npm downloads: 938"/></a>
-<img src="https://img.shields.io/badge/last%2030%20days-154-3b5bdb?style=for-the-badge" alt="last 30 days: 154"/> <img src="https://img.shields.io/badge/last%207%20days-26-7048e8?style=for-the-badge" alt="last 7 days: 26"/>
+<img src="https://img.shields.io/badge/last%2030%20days-153-3b5bdb?style=for-the-badge" alt="last 30 days: 153"/> <img src="https://img.shields.io/badge/last%207%20days-24-7048e8?style=for-the-badge" alt="last 7 days: 24"/>
 
-<sub>Downloads of <code>columnwire</code> from npm since Nov 2, 2026, data through Dec 27, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
+<sub>Downloads of <code>columnwire</code> from npm since Nov 2, 2026, data through Dec 28, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
 
 </div>
 
@@ -87,9 +87,9 @@ What went into it: a Spring MVC `HttpMessageConverter` that only answers when as
 <div data-stats="leapwire" align="center">
 
 <a href="https://npm-stat.com/charts.html?package=leapwire"><img src="https://img.shields.io/badge/npm%20downloads-513-2f9e44?style=for-the-badge" alt="npm downloads: 513"/></a>
-<img src="https://img.shields.io/badge/last%2030%20days-74-3b5bdb?style=for-the-badge" alt="last 30 days: 74"/> <img src="https://img.shields.io/badge/last%207%20days-15-7048e8?style=for-the-badge" alt="last 7 days: 15"/>
+<img src="https://img.shields.io/badge/last%2030%20days-70-3b5bdb?style=for-the-badge" alt="last 30 days: 70"/> <img src="https://img.shields.io/badge/last%207%20days-13-7048e8?style=for-the-badge" alt="last 7 days: 13"/>
 
-<sub>Downloads of <code>leapwire</code> from npm since Nov 3, 2026, data through Dec 27, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
+<sub>Downloads of <code>leapwire</code> from npm since Nov 3, 2026, data through Dec 28, 2026. npm counts every tarball fetch, so CI runs, mirrors and repeat installs are included. Maven Central publishes no public download counts.</sub>
 
 </div>
 
